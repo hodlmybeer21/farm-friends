@@ -1,0 +1,12 @@
+{
+  "name": "farm-friends",
+  "version": "1.0.0",
+  "description": "A kid-friendly Pokémon-style game where kids collect farm animals",
+  "scripts": {
+    "deploy": "gh-pages -d .",
+    "predeploy": "cp index.html 404.html"
+  },
+  "devDependencies": {
+    "gh-pages": "^5.0.0"
+  }
+}
